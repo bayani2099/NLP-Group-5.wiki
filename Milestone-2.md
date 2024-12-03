@@ -1,4 +1,4 @@
-# M2
+# To-dos for M2
 ## Implement multiple baseline solutions
 * DL based
 * Non-DL-based 
